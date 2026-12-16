@@ -69,7 +69,7 @@ You need Python 3.12, [uv](https://docs.astral.sh/uv/), the FluidSynth runtime, 
 **Linux (Ubuntu 24.04 / Debian)**
 ```sh
 sudo apt install libfluidsynth3 libportaudio2 fluid-soundfont-gm
-git clone https://github.com/jconst-dev/pc-music.git
+git clone https://github.com/jconst-dev/hardware-pulse.git
 cd pc-music
 uv sync --locked --extra audio
 PC_MUSIC_SOUNDFONT=/usr/share/sounds/sf2/FluidR3_GM.sf2 scripts/start.sh
@@ -77,7 +77,7 @@ PC_MUSIC_SOUNDFONT=/usr/share/sounds/sf2/FluidR3_GM.sf2 scripts/start.sh
 
 **Windows (PowerShell)**: first install FluidSynth and download a SoundFont, as described in [Windows](#windows).
 ```powershell
-git clone https://github.com/jconst-dev/pc-music.git
+git clone https://github.com/jconst-dev/hardware-pulse.git
 cd pc-music
 uv sync --locked --extra audio
 $env:PC_MUSIC_SOUNDFONT = "C:\SoundFonts\MuseScore_General.sf2"
@@ -114,7 +114,7 @@ sudo apt install libfluidsynth3 libportaudio2 fluid-soundfont-gm
 curl -LsSf https://astral.sh/uv/0.13.13/install.sh | sh
 
 # 3. Project and dependencies
-git clone https://github.com/jconst-dev/pc-music.git
+git clone https://github.com/jconst-dev/hardware-pulse.git
 cd pc-music
 uv sync --locked --extra audio
 ```
@@ -142,7 +142,7 @@ Telemetry inside WSL describes the Linux guest, not the Windows host.
 3. Download a SoundFont, for example **MuseScore_General.sf2** from the [official MuseScore mirror](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/) (MIT licence; keep `MuseScore_General_License.md` with it).
 4. Clone and install:
    ```powershell
-   git clone https://github.com/jconst-dev/pc-music.git
+   git clone https://github.com/jconst-dev/hardware-pulse.git
    cd pc-music
    uv sync --locked --extra audio
    ```
